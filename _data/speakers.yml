@@ -18,3 +18,10 @@
   role: "Enseignante-chercheuse"
   topic: "Multimédia interactif"
   bio: "Elle s'intéresse aux interfaces immersives et aux nouvelles formes d'interaction."
+
+- id: sophie-laurent
+  name: "Sophie Laurent"
+  affiliation: "Studio Immersion"
+  role: "Ingénieure en réalité virtuelle"
+  topic: "Expériences immersives"
+  bio: "Elle conçoit des expériences de réalité virtuelle pour la formation et la médiation culturelle."
