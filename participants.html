@@ -1,0 +1,20 @@
+---
+layout: default
+title: Participants
+---
+<section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Intervenants</h1><p class="lead mb-0">Découvrez les personnes qui participeront à cette journée.</p></div></section>
+<section class="container py-5">
+  <div class="row g-3">
+    {% for participant in site.data.participants %}
+      <div class="col-md-4">
+        <div class="info-card">
+            <h2 class="h5 selection-title">{{ participant.name }}</h2>
+            <p class="mb-1"> {{ participant.role }}</p>
+            <p class="text-secondary mb-0"> {{ participant.afffiliation }}</p>
+        </div>
+      </div>
+    {% else %}
+      <p class="col-12">Aucun participant n'est encore annoncé.</p>
+    {% endfor %}
+  </div>
+</section>

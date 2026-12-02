@@ -1,0 +1,11 @@
+- name: "Emma Dubois"
+  afffiliation: "Université de Lumière Lyon 2"
+  role: "Etudiante en Master CIM"
+
+- name: "Lucas Moreau"
+  afffiliation: "Studio PixelLab"
+  role: "Professionel de l'image"
+
+- name: "Inès Robert"
+  afffiliation: "Université de Lumière Lyon 2"
+  role: "Doctorante"
